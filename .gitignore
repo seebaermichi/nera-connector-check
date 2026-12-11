@@ -1,0 +1,6 @@
+node_modules
+public
+.env
+.npmrc
+.vite
+.nera-cache

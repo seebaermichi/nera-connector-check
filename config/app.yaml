@@ -1,0 +1,12 @@
+lang: en
+name: "Nera connector check"
+robots: index,follow
+
+translations:
+  en:
+    app_description: A static site built with Nera
+    app_keywords: nera, static site generator
+    skip_to_content: Skip to content
+    imprint: Imprint
+    privacy: Privacy
+base_path: /nera-connector-check

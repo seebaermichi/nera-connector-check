@@ -1,0 +1,24 @@
+{
+    "name": "nera-connector-check",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "nera dev",
+        "build": "nera build",
+        "serve": "nera serve",
+        "validate": "nera validate",
+        "check": "nera build --check"
+    },
+    "dependencies": {
+        "@nera-static/nera": "^1.37.0"
+    },
+    "overrides": {
+        "js-beautify": {
+            "glob": "^14.0.2",
+            "editorconfig": {
+                "minimatch": "^11.0.1"
+            }
+        }
+    }
+}
